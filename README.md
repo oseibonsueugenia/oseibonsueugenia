@@ -1,4 +1,4 @@
-# Hi, I'm Eugenia 👋
+# Hi, I'm Eugenia!!!
 
 I'm a Computer Science student at the University of Chicago passionate about 
 building real things with code.
