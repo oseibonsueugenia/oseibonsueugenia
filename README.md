@@ -1,10 +1,9 @@
 # Hi, I'm Eugenia Osei Bonsu! 👋
 
-🎓 Computer Science student @ University of Chicago (Class of 2029)
-💡 Interests: AI tools, app development, automation, and building things that actually work
-🌱 Currently learning: React Native, AI integration (Claude API, MCP servers), and full-stack development
-🚀 Working on: A mobile planner app in React Native / Expo Go with a small team —
-   making real decisions about architecture, UI, and deployment
+🎓 Computer Science student @ University of Chicago (Class of 2029)  
+💡 Interests: AI tools, app development, automation, and building things that actually work  
+🌱 Currently learning: React Native, AI integration (Claude API, MCP servers), and full-stack development  
+🚀 Working on: A mobile planner app in React Native / Expo Go with a small team  
 
 ## 🔧 Technical Skills
 
@@ -32,4 +31,4 @@
 
 ## 📫 Let's Connect
 - 📧 Email: oseibonsueugenia@uchicago.edu
-- 💼 [LinkedIn](https://www.linkedin.com/in/eugenia-osei-bonsu/)
+- 💼 ![LinkedIn](https://www.linkedin.com/in/eugenia-osei-bonsu/)
