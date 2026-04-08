@@ -1,32 +1,35 @@
-# Hi, I'm Eugenia!!!
+# Hi, I'm Eugenia Osei Bonsu! 👋
 
-I'm a Computer Science student at the University of Chicago passionate about 
-building real things with code.
+🎓 Computer Science student @ University of Chicago (Class of 2029)
+💡 Interests: AI tools, app development, automation, and building things that actually work
+🌱 Currently learning: React Native, AI integration (Claude API, MCP servers), and full-stack development
+🚀 Working on: A mobile planner app in React Native / Expo Go with a small team —
+   making real decisions about architecture, UI, and deployment
 
-## 🛠️ Technologies & Tools
+## 🔧 Technical Skills
+
+**Languages:**
+
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 ![C++](https://img.shields.io/badge/-C++-00599C?style=flat&logo=cplusplus&logoColor=white)
 ![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat&logo=mysql&logoColor=white)
 ![HTML](https://img.shields.io/badge/-HTML-E34F26?style=flat&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/badge/-CSS-1572B6?style=flat&logo=css3&logoColor=white)
+
+**Frameworks & Tools:**
+
 ![React Native](https://img.shields.io/badge/-React%20Native-61DAFB?style=flat&logo=react&logoColor=black)
+![Expo](https://img.shields.io/badge/-Expo-000020?style=flat&logo=expo&logoColor=white)
+![Pygame](https://img.shields.io/badge/-Pygame-3776AB?style=flat&logo=python&logoColor=white)
 ![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/-GitHub-181717?style=flat&logo=github&logoColor=white)
+![Cursor](https://img.shields.io/badge/-Cursor%20AI-000000?style=flat&logo=cursor&logoColor=white)
 
-## 🚀 Projects
+**Certifications:**
 
-### Corner Case — Pygame Game
-Built a fully functional game in Python with two classmates using object-oriented 
-programming principles. Focused on game logic architecture, collaborative development, 
-and iterative feature building.
+![PCEP](https://img.shields.io/badge/-PCEP%20Certified-3776AB?style=flat&logo=python&logoColor=white)
 
-### Group Planner App *(In Progress)*
-Co-developing a mobile planner app with React Native and Expo Go. Making real 
-decisions around state management, UI/UX, and deployment for actual users.
-
-## 📌 Currently
-- 🎓 Studying Computer Science at the University of Chicago
-- 🤖 Member of UChicago Autonomous Robotics Team (C++)
-
-## 📫 Reach Me
-- Email: oseibonsueugenia@uchicago.edu or oseibonsueugenia@gmail.com
+## 📫 Let's Connect
+- 📧 Email: oseibonsueugenia@uchicago.edu
+- 💼 [LinkedIn](https://www.linkedin.com/in/eugenia-osei-bonsu/)
